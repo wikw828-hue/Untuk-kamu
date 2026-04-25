@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Kamu 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffc0cb, #ffe4e1);
+      text-align: center;
+      padding: 50px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #ddd;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Hai Kamu 🌸</h1>
+  <p>Aku ngerasa kayak lagi di masa “Seventeen”...</p>
+  <p>Semua terasa lebih berwarna sejak kenal kamu.</p>
+  <p>Senyum kamu, cara kamu ngobrol... semuanya spesial buat aku.</p>
+
+  <h2>Mau nggak kamu jadi bagian dari cerita aku? 💖</h2>
+
+  <button id="yes" onclick="iya()">Iya 💕</button>
+  <button id="no" onclick="tidak()">Tidak 🙂</button>
+
+  <h3 id="hasil"></h3>
+</div>
+
+<audio autoplay loop controls>
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function iya() {
+  document.getElementById("hasil").innerHTML =
+    "Makasih ya 💖 Aku bakal jaga ini baik-baik 😊";
+}
+
+function tidak() {
+  document.getElementById("hasil").innerHTML =
+    "Nggak apa-apa 🙂 Makasih udah jujur ya. Aku tetap menghargai kamu.";
+}
+</script>
+
+</body>
+</html>
